@@ -1,6 +1,11 @@
-# Vision-Based Desktop Automation with Dynamic Icon Grounding
+<div align="center">
+  <img src="logo.png" alt="TJM Labs Logo" width="200"/>
+  <h1>TJM Labs: Vision-Based Desktop Automation</h1>
+  <p><b>Next-Generation Dynamic Icon Grounding with Florence-2</b></p>
+  <p><i>Built for the TJM Labs Team to revolutionize desktop automation.</i></p>
+</div>
 
-A Python application that uses **Florence-2** computer vision model to dynamically locate and interact with desktop icons on Windows. The system finds the Notepad icon regardless of its position on the desktop, enabling robust automation even when icon positions change.
+A state-of-the-art Python application that leverages the powerful **Florence-2** computer vision model to dynamically locate and interact with desktop icons on Windows. This system intelligently finds the target icon regardless of its position on the desktop, enabling unbreakable automation even in volatile environments.
 
 ## Features
 
@@ -206,7 +211,7 @@ The [ScreenSpot-Pro paper](https://arxiv.org/abs/2504.07981) uses a **two-stage 
 ```python
 from src.grounding import GroundingEngine
 
-engine = GroundingEngine(model_name="microsoft/Florence-2-large")
+engine = GroundingEngine(model_name="microsoft/Florence-2-base-ft")
 engine.load_model()
 
 # Ground any target
@@ -238,6 +243,6 @@ MIT License
 
 ## Acknowledgments
 
-- [Microsoft Florence-2](https://huggingface.co/microsoft/Florence-2-large)
+- [Microsoft Florence-2](https://huggingface.co/microsoft/Florence-2-base-ft)
 - [ScreenSpot-Pro Paper](https://arxiv.org/abs/2504.07981) - Cascaded search inspiration
 - [JSONPlaceholder](https://jsonplaceholder.typicode.com/) - Test API
